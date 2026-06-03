@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background -->
+  <rect x="10" y="5" width="80" height="90" rx="10" fill="#3b82f6"/>
+  
+  <!-- Top Right Fold Effect -->
+  <path d="M70,5 L90,25 L90,15 C90,9.477 85.523,5 80,5 L70,5 Z" fill="#2563eb"/>
+  <polygon points="70,5 70,25 90,25" fill="#60a5fa"/>
+  
+  <!-- Text Lines -->
+  <rect x="25" y="35" width="50" height="6" rx="3" fill="#ffffff"/>
+  <rect x="25" y="50" width="40" height="6" rx="3" fill="#ffffff"/>
+  <rect x="25" y="65" width="50" height="6" rx="3" fill="#ffffff"/>
+  
+  <!-- Avatar / Header placeholder -->
+  <circle cx="35" cy="20" r="8" fill="#ffffff"/>
+  <rect x="48" y="17" width="25" height="6" rx="3" fill="#ffffff"/>
+</svg>
